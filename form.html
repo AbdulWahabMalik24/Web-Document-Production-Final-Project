@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fan Club Registration | Cream City Courtside</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark portal-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Cream City Courtside</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="form.html">Fan Club Registration</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-banner page-banner-form">
+        <div class="container py-5">
+            <p class="eyebrow-text mb-2">Module 4 &amp; 6 Form Mastery</p>
+            <h1 class="page-title display-4">Join the Bucks Fan Club</h1>
+            <p class="lead mb-0">Register your support, share your game-day style, and become part of the Cream City Courtside community.</p>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <section class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-lg-7">
+                    <div class="content-panel">
+                        <h2 class="section-heading">Registration Form</h2>
+                        <form action="https://webdevbasics.net/scripts/demo.php" method="post" class="fan-form">
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label email-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label password-label">Create Password</label>
+                                <input type="password" class="form-control" id="password" name="password" 
+                                       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" 
+                                       title="Use at least one uppercase letter, one lowercase letter, and one number." required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="favoritePlayer" class="form-label">Favorite Bucks Player</label>
+                                <input type="text" class="form-control" id="favoritePlayer" name="favoritePlayer" placeholder="Giannis Antetokounmpo">
+                            </div>
+                            <div class="mb-3">
+                                <label for="gamePlan" class="form-label">Preferred Game Experience</label>
+                                <select class="form-select" id="gamePlan" name="gamePlan">
+                                    <option value="Lower Bowl">Lower Bowl Energy</option>
+                                    <option value="Upper Deck">Upper Deck Loud</option>
+                                    <option value="Watch Party">Watch Party at Home</option>
+                                    <option value="Road Game">Road Trip Crew</option>
+                                </select>
+                            </div>
+
+                            <fieldset class="mb-4">
+                                <legend class="section-heading fs-5 mb-3">Jersey Size</legend>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="jerseySize" id="sizeSmall" value="Small" required>
+                                    <label class="form-check-label size-small" for="sizeSmall">Small</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="jerseySize" id="sizeMedium" value="Medium">
+                                    <label class="form-check-label size-medium" for="sizeMedium">Medium</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="jerseySize" id="sizeLarge" value="Large">
+                                    <label class="form-check-label size-large" for="sizeLarge">Large</label>
+                                </div>
+                            </fieldset>
+
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Why do you love the Bucks?</label>
+                                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell us about your favorite Bucks memory."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn submit-button">Submit Registration</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <aside class="info-card h-100">
+                        <h2 class="section-heading">Fan Club Benefits</h2>
+                        <p>Members can share their favorite players, track upcoming games, and represent Milwaukee pride with their preferred jersey size.</p>
+                        <p class="mb-0">This form uses custom label styling, a password validation pattern, and radio button labels with different font sizes to demonstrate form control mastery.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <p class="mb-0">&copy; 2026 Cream City Courtside. Built for Comp Sci 113.</p>
+            <p class="mb-0">Return to the <a href="index.html">homepage</a> or browse the <a href="schedule.html">schedule</a>.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
